@@ -506,7 +506,7 @@ function home(){
   const sx=50+25.9*Math.sin(th),sy=60-25.9*Math.cos(th),tx=50+38*Math.cos(a),ty=(50+39.5*Math.sin(a))*1.2-5.5;
   const dx=tx-sx,dy=ty-sy,L=Math.hypot(dx,dy),k=Math.max(0,(L-8.2)/L);
   lines+=`<path d="M${sx.toFixed(2)} ${sy.toFixed(2)}L${(sx+dx*k).toFixed(2)} ${(sy+dy*k).toFixed(2)}" style="stroke:${col(c.h)}" fill="none" stroke-width=".5" stroke-linecap="round"/><circle cx="${sx.toFixed(2)}" cy="${sy.toFixed(2)}" r=".8" style="fill:${col(c.h)}"/>`});
- return `${topbar('Budget')}
+ return `${topbar('Jeebox')}
  <div class="seg" style="max-width:220px;margin:0 auto 10px"><button class="${p.t==='week'?'on':''}" data-a="hseg" data-k="week">Week</button><button class="${p.t==='month'?'on':''}" data-a="hseg" data-k="month">Month</button></div>
  <div class="mnav"><button data-a="hprev" aria-label="Previous">‹</button><button class="mt" data-a="jump" aria-label="Pick a month">${r.label} ▾</button><button data-a="hnext" aria-label="Next">›</button></div>
  
