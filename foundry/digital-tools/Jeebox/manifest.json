@@ -1,6 +1,6 @@
 {
-  "name": "Budget boxes",
-  "short_name": "Budget boxes",
+  "name": "Jeebox",
+  "short_name": "Jeebox",
   "description": "Simple offline budget with boxes, pay and debts.",
   "start_url": "./index.html",
   "scope": "./",
